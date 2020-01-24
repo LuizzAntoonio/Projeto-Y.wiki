@@ -1,1 +1,1 @@
-![](C:\Users\luiz.carmo\Pictures\processed.jpeg)
+C:\Users\luiz.carmo\Pictures\processed.jpeg
